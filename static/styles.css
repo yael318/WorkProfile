@@ -1,0 +1,193 @@
+:root {
+    --accent-color: #8e44ad; /* סגול מודגש */
+    --text-main: #111; /* כהה לקריאה */
+    --page-bg: #f2f0f5; /* רקע בהיר ונקי */
+    --bar-bg: #222; /* רקע כותרת ותחתית */
+    --bar-text: #f0f0f0;
+    --radius-standard: 12px;
+    --shadow-standard: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+body {
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+    color: var(--text-main);
+    background-color: var(--page-bg);
+}
+
+header, footer {
+    background-color: var(--bar-bg);
+    color: var(--bar-text);
+    text-align: center;
+    padding: 1em 0;
+}
+
+.nav-item {
+    color: var(--bar-text);
+    margin: 0 15px;
+    font-weight: 500;
+}
+
+.nav-item:hover {
+    color: var(--accent-color);
+    transition: color 0.3s ease;
+}
+
+.action-buttons {
+    display: flex;
+    justify-content: center;
+    margin: 15px 0;
+}
+
+.btn-primary {
+    background-color: var(--accent-color);
+    color: #fff;
+    border: none;
+    padding: 14px 26px;
+    margin: 0 10px;
+    border-radius: var(--radius-standard);
+    cursor: pointer;
+    font-size: 1rem;
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: #732d91; /* כהה יותר בסגול */
+    transform: translateY(-3px);
+}
+
+.btn-disabled {
+    background-color: #bbb;
+    cursor: not-allowed;
+}
+
+.card-box, .card-box-disabled {
+    display: inline-block;
+    padding: 22px;
+    margin: 12px;
+    background-color: #fff;
+    border-radius: var(--radius-standard);
+    box-shadow: var(--shadow-standard);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+    cursor: pointer;
+}
+
+.card-box-disabled:hover {
+    opacity: 0.6;
+    transform: translateY(-2px);
+    cursor: not-allowed;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+#cardsWrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+}
+
+.row-container {
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+    margin: 0 auto;
+}
+
+#statusPanel {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 25px auto;
+    padding: 18px;
+    width: 25%;
+    background-color: #ececec;
+    border-radius: var(--radius-standard);
+    box-shadow: var(--shadow-standard);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#statusPanel:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+#statusPanel h3 {
+    margin: 0;
+    font-size: 1.3em;
+    font-weight: 600;
+}
+
+.state-ok {
+    color: #27ae60;
+}
+
+.state-fail {
+    color: #c0392b;
+}
+
+/* Modal */
+.modal-layer {
+    display: none;
+    position: fixed;
+    z-index: 20;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    overflow: auto;
+    background-color: rgba(0,0,0,0.5);
+}
+
+.modal-inner {
+    background-color: #fff;
+    margin: 10% auto;
+    padding: 25px;
+    width: 32%;
+    border-radius: var(--radius-standard);
+    box-shadow: var(--shadow-standard);
+}
+
+.modal-close {
+    float: right;
+    font-size: 24px;
+    font-weight: bold;
+    color: #888;
+    cursor: pointer;
+}
+
+.modal-close:hover {
+    color: #444;
+}
+
+/* Inputs */
+input[type=text], input[type=number] {
+    width: 97%;
+    padding: 13px 18px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+/* Submit Button */
+button[type=submit] {
+    background-color: #16a085;
+    color: #fff;
+    padding: 15px 25px;
+    margin: 10px 0;
+    width: 100%;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: opacity 0.25s ease;
+}
+
+button[type=submit]:hover {
+    opacity: 0.8;
+}
