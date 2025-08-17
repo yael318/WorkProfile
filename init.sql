@@ -19,5 +19,6 @@ CREATE TABLE IF NOT EXISTS `people` (
 
 INSERT INTO `people` (`firstname`, `lastname`, `age`, `address`, `workplace`) VALUES
 ('John', 'Doe', 30, '123 Main St, New York, NY 10030', 'Google'),
-('Jane', 'Doe', 28, '123 Main St, New York, NY 10030', 'Microsoft'),
-('Jack', 'Doe', 25, '123 Main St, New York, NY 10030', 'Amazon');
+('yael', 'cohen', 21, '123 Main St, New York, NY 10030', 'RBNS'),
+('shulamit', 'sharabani', 45, '123 Main St, New York, NY 10030', 'Amazon'),
+('Jane', 'Doe', 28, '123 Main St, New York, NY 10030', 'Microsoft');

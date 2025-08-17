@@ -18,15 +18,9 @@ config = {
 
 
 def demo_data() -> list[Person]:
-    person1 = Person(
-        1, "John", "Doe", 30, "76 Ninth Avenue St, New York, NY 10011, USA", "Google"
-    )
-    person2 = Person(
-        2, "Jane", "Doe", 28, "15 Aabogade St, Aarhus, Denmark 8200", "Microsoft"
-    )
-    person3 = Person(
-        3, "Jack", "Doe", 25, "98 Yigal Alon St, Tel Aviv, Israel 6789141", "Amazon"
-    )
+    person1 = Person(1, "John", "Doe", 30, "76 Ninth Avenue St, New York, NY 10011, USA", "Google")
+    person2 = Person(2, "yael", "cohen", 21, "31 Aabogade St, Aarhus, Denmark 8200", "Microsoft") 
+    person3 = Person(3, "shulamit", "sharabani", 45, "98 Yigal Alon St, Tel Aviv, Israel 6789141", "Amazon")
 
     return [person1, person2, person3]
 
@@ -128,8 +122,9 @@ def health_check() -> bool:
             finally:
                 cursor.close()
                 cnx.close()
+                Response = True
         return False
     except mysql.connector.Error as err:
-        print(f"Health check DB error: {err}")
+        print( "DB error: {err}")
         return False
 

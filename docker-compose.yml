@@ -8,16 +8,19 @@ services:
     ports:
       - "8080:80"
     volumes:
-      - ./nginx/nginx-compose.conf:/etc/nginx/conf.d/default.conf
+      - ./nginx/nginx-compose-config.conf:/etc/nginx/conf.d/default.conf
       - ./static:/usr/share/nginx/html/static
     depends_on:
       workprofile:
+        context: ..
         condition: service_healthy
     networks:
       - nginx-network
 
   workprofile:
-    build: .
+    build: 
+      context: ..
+      dockerfile: Dockerfile
     container_name: workprofile-app
     ports:
       - "5000:5000"
